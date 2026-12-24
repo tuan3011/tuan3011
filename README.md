@@ -113,27 +113,6 @@ A personal engineering laboratory exploring Spring Boot and Hibernate internals 
 
 A long-term commitment to strengthening problem-solving skills, algorithmic thinking, and data structure fundamentals.
 
-## GitHub Analytics
-
-<p align="left">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=tuan3011&show_icons=true&include_all_commits=true&bg_color=000000&title_color=FFFFFF&text_color=C9D1D9&icon_color=FFFFFF&ring_color=FFFFFF&border_color=30363D&border_radius=8&card_width=470" alt="GitHub Stats" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tuan3011&layout=compact&langs_count=8&bg_color=000000&title_color=FFFFFF&text_color=C9D1D9&border_color=30363D&border_radius=8&card_width=456" alt="Most Used Languages" />
-</p>
-
-<p align="left">
-  <img width="100%" src="https://streak-stats.demolab.com?user=tuan3011&amp;background=000000&amp;border=30363D&amp;stroke=30363D&amp;ring=FFFFFF&amp;fire=FFFFFF&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;currStreakLabel=FFFFFF&amp;sideLabels=C9D1D9&amp;dates=8B949E&amp;border_radius=8&amp;card_width=950" alt="GitHub Streak" />
-</p>
-
-### Contribution Activity
-
-<p align="left">
-  <a href="https://github.com/tuan3011">
-    <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=tuan3011&amp;bg_color=000000&amp;color=C9D1D9&amp;line=FFFFFF&amp;point=8B949E&amp;area_color=30363D&amp;area=true&amp;hide_border=true&amp;hide_title=true&amp;radius=8" alt="GitHub Activity Graph" />
-  </a>
-</p>
-
----
-
 ## Connect With Me
 
 - **LinkedIn:** [Võ Thanh Tuấn](https://www.linkedin.com/in/thanhtuan3011/)
