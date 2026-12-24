@@ -9,8 +9,6 @@ Ho Chi Minh City, Vietnam
 
 ## About Me
 
-## About Me
-
 I am a Software Engineering student at FPT University, currently working as a Full Stack IT Intern at Humventures, where I contribute to the development of CRM and ticket management systems.
 
 My experience spans full-stack development, backend architecture, microservices, database design, cloud infrastructure, and automated testing. I have a strong interest in building reliable and maintainable software that addresses real-world business needs.
