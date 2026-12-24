@@ -116,8 +116,8 @@ A long-term commitment to strengthening problem-solving skills, algorithmic thin
 ## GitHub Analytics
 
 <p align="left">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=tuan3011&amp;show_icons=true&amp;include_all_commits=true&amp;bg_color=000000&amp;title_color=FFFFFF&amp;text_color=C9D1D9&amp;icon_color=FFFFFF&amp;ring_color=FFFFFF&amp;border_color=30363D&amp;border_radius=8&amp;card_width=470" alt="GitHub Stats" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tuan3011&amp;layout=compact&amp;langs_count=8&amp;bg_color=000000&amp;title_color=FFFFFF&amp;text_color=C9D1D9&amp;border_color=30363D&amp;border_radius=8&amp;card_width=456" alt="Most Used Languages" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=tuan3011&show_icons=true&include_all_commits=true&bg_color=000000&title_color=FFFFFF&text_color=C9D1D9&icon_color=FFFFFF&ring_color=FFFFFF&border_color=30363D&border_radius=8&card_width=470" alt="GitHub Stats" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tuan3011&layout=compact&langs_count=8&bg_color=000000&title_color=FFFFFF&text_color=C9D1D9&border_color=30363D&border_radius=8&card_width=456" alt="Most Used Languages" />
 </p>
 
 <p align="left">
