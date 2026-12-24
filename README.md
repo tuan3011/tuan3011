@@ -1,49 +1,107 @@
-# Võ Thanh Tuấn 
+# Võ Thanh Tuấn
+### Software Engineer | Full-Stack Development
 
-Software Engineering student focused on Java backend development, API architecture, and database design.
+IT Intern (Full Stack) at Humventures · Software Engineering Student at FPT University
 
-## Professional Summary
-I am a Software Engineering undergraduate at FPT University specializing in backend systems. My core technical focus is the Java and Spring ecosystem, where I build robust RESTful APIs and design relational databases. I approach software engineering through practical project development, translating business requirements into scalable backend workflows, and maintaining a strict daily discipline of algorithmic problem-solving.
+Ho Chi Minh City, Vietnam
 
-## Current Focus
-- **Backend Architecture:** Structuring and implementing RESTful APIs with Spring Boot.
-- **Framework Internals:** Deep-diving into Spring Boot and Hibernate mechanisms through hands-on debugging in my [learning laboratory](https://github.com/tuan3011/SpringBoot-with-Me).
-- **Problem Solving:** Ongoing [365-day LeetCode journey](https://github.com/tuan3011/365-Days-of-LeetCoding-with-Me) to master Data Structures and Algorithms.
-- **Engineering Fundamentals:** Clean code practices, OOP design patterns, and database normalization.
+[LinkedIn](https://www.linkedin.com/in/thanhtuan3011/) · [Email](mailto:vothanhtuan3011@gmail.com) · [LeetCode](https://leetcode.com/u/ttuan3011/)
+
+## About Me
+
+## About Me
+
+I am a Software Engineering student at FPT University, currently working as a Full Stack IT Intern at Humventures, where I contribute to the development of CRM and ticket management systems.
+
+My experience spans full-stack development, backend architecture, microservices, database design, cloud infrastructure, and automated testing. I have a strong interest in building reliable and maintainable software that addresses real-world business needs.
+
+I also have hands-on experience with AI-assisted software development and multi-agent orchestration, integrating AI tools into my daily engineering workflow to improve development efficiency and software quality.
+
+## Professional Experience
+
+### Humventures
+**IT Intern (Full Stack) | Present**
+
+### FPT Software Academy
+**Project Team Leader | Software Engineering**
+
+- Led a five-member development team building a microservices-based e-commerce and auction platform.
+- Coordinated cross-team dependencies, API contracts, and development progress.
+- Contributed to backend development and cross-service integration.
+- Managed CI/CD workflows, containerized environments, and cloud deployment.
+- Coordinated functional, integration, and end-to-end testing.
 
 ## Technical Stack
-- **Languages:** Java, SQL, C++
-- **Backend & APIs:** Spring Boot, RESTful APIs
-- **Databases:** Microsoft SQL Server, MySQL
-- **Engineering & Tools:** Git, GitHub, Swagger/OpenAPI, Postman, OOP, MVC
 
-## Engineering Work
+| Category | Technologies |
+|----------|-------------|
+| Languages | Java, TypeScript, SQL, C++ |
+| Backend | Spring Boot, Spring Data JPA, Hibernate, Spring Security |
+| Frontend | React, TypeScript |
+| Architecture | Microservices, RESTful APIs, MVC |
+| Databases | PostgreSQL, SQL Server, MySQL |
+| Messaging | Apache Kafka, SSE |
+| DevOps | Docker, Docker Compose, GitLab CI/CD, GitLab Runner |
+| Cloud & Infrastructure | AWS EC2, Linux, Ubuntu Server |
+| Testing | Playwright, Postman, Integration Testing, E2E Testing |
+| Tools | Git, GitHub, GitLab, Swagger, OpenAPI, Flyway |
 
-### [SEAL - Hackathon Management System](https://github.com/tuan3011/SEAL-Hackathon-Management)
-*Backend Developer | Java, Spring Boot, SQL Server*
-- Designed and implemented RESTful API workflows to support core hackathon management operations.
-- Handled data persistence and database design using SQL Server.
-- Documented API endpoints with Swagger/OpenAPI for clear frontend integration.
+## Featured Projects
 
-### [IoT Indoor Air Quality Monitor](https://github.com/tuan3011/IoT-Indoor-Air-Quality-Monitor)
-*IoT Developer | C++, ESP32*
-- Engineered a smart environmental monitoring system processing real-time sensor data (DHT11, MQ series).
-- Developed a 10-level alert system and an embedded real-time web dashboard for data visualization.
-- Demonstrated systems programming and hardware-software integration capabilities.
+### Nexus — E-Commerce & Auction Platform
+
+**Project Team Leader | Backend, DevOps & Testing**
+
+Java 21 · Spring Boot · PostgreSQL · Kafka · Docker · AWS EC2
+
+- Implemented shipment-related business logic within the Fulfillment microservice.
+- Configured database migrations using Flyway.
+- Containerized backend microservices and PostgreSQL databases.
+- Built CI/CD pipelines with automated build verification and Docker image generation.
+- Deployed containerized services to AWS EC2.
+- Validated Stripe payment workflows and Kafka-based asynchronous communication.
+- Established Playwright E2E testing workflows with automated evidence collection.
+
+### [Hiểu Mình — Eysenck Personality Assessment](https://github.com/tuan3011/hieu-minh-backend)
+
+**Personal Project | Full Stack Developer**
+
+Java 21 · Spring Boot · PostgreSQL · React · TypeScript · Docker
+
+- Developed a full-stack personality assessment application based on real user requirements.
+- Implemented anonymous sessions, response validation, and automated scoring.
+- Applied pessimistic locking to handle concurrent submissions.
+- Built a responsive interface with autosave, session recovery, and result visualization.
+- Configured database migrations, automated testing, and containerization.
+
+[Live Demo](https://khichat.vercel.app/) · [Source Code](https://github.com/tuan3011/hieu-minh-backend)
+
+### [SEAL — Hackathon Management System](https://github.com/tuan3011/SEAL-Hackathon-Management)
+
+**Backend Developer | Academic Project**
+
+Java · Spring Boot · PostgreSQL · Spring Security · SSE
+
+- Implemented mentorship request workflows and state transitions.
+- Applied optimistic locking to handle concurrent updates.
+- Enforced resource ownership validation and API access control.
+- Contributed to asynchronous notifications using Spring Events and SSE.
+- Optimized database operations through batch inserts.
+
+[Source Code](https://github.com/tuan3011/SEAL-Hackathon-Management)
 
 ## Continuous Learning
 
-**[SpringBoot-with-Me](https://github.com/tuan3011/SpringBoot-with-Me)**  
-A long-term learning laboratory documenting my journey to master Java Backend internals. The goal is to move beyond "cargo-cult" programming to deeply understand how Spring Boot and Hibernate operate under the hood through debugging, breaking code, and practical experiments.
+### [SpringBoot-with-Me](https://github.com/tuan3011/SpringBoot-with-Me)
 
-**[365 Days of LeetCoding](https://github.com/tuan3011/365-Days-of-LeetCoding-with-Me)**  
-A dedicated personal initiative to solve algorithmic challenges daily. This practice strengthens my analytical thinking, improves code efficiency, and builds the long-term discipline required for professional software engineering.
+A personal engineering laboratory exploring Spring Boot and Hibernate internals through debugging, practical experiments, and source code analysis.
 
-## Professional Experience
-**Teaching Assistant (Team Leader) | VUS**  
-Coordinated a team of 4 Teaching Assistants and collaborated directly with international teachers. This role developed my ability to communicate technical concepts, lead small teams, and operate effectively within a structured organizational environment.
+### [365 Days of LeetCoding](https://github.com/tuan3011/365-Days-of-LeetCoding-with-Me)
 
-## Contact
-- **LinkedIn:** [in/thanhtuan3011](https://www.linkedin.com/in/thanhtuan3011/)
-- **Email:** [vothanhtuan3011@gmail.com](mailto:vothanhtuan3011@gmail.com)
-- **LeetCode:** [ttuan3011](https://leetcode.com/u/ttuan3011/)
+A long-term commitment to improving problem-solving skills, algorithmic thinking, and data structure fundamentals.
+
+## Connect With Me
+
+- LinkedIn: [Võ Thanh Tuấn](https://www.linkedin.com/in/thanhtuan3011/)
+- Email: [vothanhtuan3011@gmail.com](mailto:vothanhtuan3011@gmail.com)
+- LeetCode: [ttuan3011](https://leetcode.com/u/ttuan3011/)
