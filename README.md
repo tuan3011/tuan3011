@@ -1,26 +1,40 @@
+<div align="center">
+
 # Võ Thanh Tuấn
+
 ### Software Engineer | Full-Stack Development
 
-IT Intern (Full Stack) at Humventures · Software Engineering Student at FPT University
+**IT Intern (Full Stack) at Humventures** · **Software Engineering Student at FPT University**
 
 Ho Chi Minh City, Vietnam
 
 [LinkedIn](https://www.linkedin.com/in/thanhtuan3011/) · [Email](mailto:vothanhtuan3011@gmail.com) · [LeetCode](https://leetcode.com/u/ttuan3011/)
 
+</div>
+
+---
+
 ## About Me
 
-I am a Software Engineering student at FPT University, currently working as a Full Stack IT Intern at Humventures, where I contribute to the development of CRM and ticket management systems.
+I am a Software Engineering student at FPT University, currently working as a Full Stack IT Intern at Humventures, where I contribute to the development of Customer Relationship Management (CRM) and ticket management systems.
 
-My experience spans full-stack development, backend architecture, microservices, database design, cloud infrastructure, and automated testing. I have a strong interest in building reliable and maintainable software that addresses real-world business needs.
+My experience spans full-stack development, backend architecture, microservices, database design, cloud infrastructure, and automated testing. I am particularly interested in building reliable and maintainable software that addresses real-world business needs.
 
 I also have hands-on experience with AI-assisted software development and multi-agent orchestration, integrating AI tools into my daily engineering workflow to improve development efficiency and software quality.
 
 ## Professional Experience
 
 ### Humventures
+
 **IT Intern (Full Stack) | Present**
 
+- Contribute to the development and maintenance of CRM and ticket management systems.
+- Develop full-stack features supporting customer interactions, ticket lifecycle management, and internal business workflows.
+- Participate in backend development, frontend implementation, database operations, and system integration.
+- Apply AI-assisted development and agent orchestration to support implementation, debugging, testing, and code review.
+
 ### FPT Software Academy
+
 **Project Team Leader | Software Engineering**
 
 - Led a five-member development team building a microservices-based e-commerce and auction platform.
@@ -32,17 +46,18 @@ I also have hands-on experience with AI-assisted software development and multi-
 ## Technical Stack
 
 | Category | Technologies |
-|----------|-------------|
-| Languages | Java, TypeScript, SQL, C++ |
-| Backend | Spring Boot, Spring Data JPA, Hibernate, Spring Security |
-| Frontend | React, TypeScript |
-| Architecture | Microservices, RESTful APIs, MVC |
-| Databases | PostgreSQL, SQL Server, MySQL |
-| Messaging | Apache Kafka, SSE |
-| DevOps | Docker, Docker Compose, GitLab CI/CD, GitLab Runner |
-| Cloud & Infrastructure | AWS EC2, Linux, Ubuntu Server |
-| Testing | Playwright, Postman, Integration Testing, E2E Testing |
-| Tools | Git, GitHub, GitLab, Swagger, OpenAPI, Flyway |
+|:---------|:-------------|
+| **Languages** | Java, TypeScript, SQL, C++ |
+| **Backend** | Spring Boot, Spring Data JPA, Hibernate, Spring Security |
+| **Frontend** | React, TypeScript |
+| **Architecture** | Microservices, RESTful APIs, MVC |
+| **Databases** | PostgreSQL, SQL Server, MySQL |
+| **Messaging & Integration** | Apache Kafka, gRPC, SSE |
+| **DevOps** | Docker, Docker Compose, GitLab CI/CD, GitLab Runner |
+| **Cloud & Infrastructure** | AWS EC2, Linux, Ubuntu Server, Nginx |
+| **Testing** | Playwright, Postman, Integration Testing, E2E Testing |
+| **AI-Assisted Development** | Agent Orchestration, Context Engineering, AI-Assisted Coding |
+| **Tools** | Git, GitHub, GitLab, Swagger, OpenAPI, Flyway |
 
 ## Featured Projects
 
@@ -50,7 +65,7 @@ I also have hands-on experience with AI-assisted software development and multi-
 
 **Project Team Leader | Backend, DevOps & Testing**
 
-Java 21 · Spring Boot · PostgreSQL · Kafka · Docker · AWS EC2
+*Java 21 · Spring Boot · PostgreSQL · Kafka · Docker · AWS EC2 · Playwright*
 
 - Implemented shipment-related business logic within the Fulfillment microservice.
 - Configured database migrations using Flyway.
@@ -60,11 +75,13 @@ Java 21 · Spring Boot · PostgreSQL · Kafka · Docker · AWS EC2
 - Validated Stripe payment workflows and Kafka-based asynchronous communication.
 - Established Playwright E2E testing workflows with automated evidence collection.
 
+---
+
 ### [Hiểu Mình — Eysenck Personality Assessment](https://github.com/tuan3011/hieu-minh-backend)
 
-**Personal Project | Full Stack Developer**
+**Full Stack Developer | Personal Project**
 
-Java 21 · Spring Boot · PostgreSQL · React · TypeScript · Docker
+*Java 21 · Spring Boot · PostgreSQL · React · TypeScript · Docker*
 
 - Developed a full-stack personality assessment application based on real user requirements.
 - Implemented anonymous sessions, response validation, and automated scoring.
@@ -74,11 +91,13 @@ Java 21 · Spring Boot · PostgreSQL · React · TypeScript · Docker
 
 [Live Demo](https://khichat.vercel.app/) · [Source Code](https://github.com/tuan3011/hieu-minh-backend)
 
+---
+
 ### [SEAL — Hackathon Management System](https://github.com/tuan3011/SEAL-Hackathon-Management)
 
 **Backend Developer | Academic Project**
 
-Java · Spring Boot · PostgreSQL · Spring Security · SSE
+*Java · Spring Boot · PostgreSQL · Spring Security · SSE*
 
 - Implemented mentorship request workflows and state transitions.
 - Applied optimistic locking to handle concurrent updates.
@@ -96,10 +115,33 @@ A personal engineering laboratory exploring Spring Boot and Hibernate internals 
 
 ### [365 Days of LeetCoding](https://github.com/tuan3011/365-Days-of-LeetCoding-with-Me)
 
-A long-term commitment to improving problem-solving skills, algorithmic thinking, and data structure fundamentals.
+A long-term commitment to strengthening problem-solving skills, algorithmic thinking, and data structure fundamentals.
+
+## GitHub Analytics
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=tuan3011&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tuan3011&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most Used Languages" />
+</p>
+
+<p align="center">
+  <img width="70%" src="https://streak-stats.demolab.com?user=tuan3011&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+</p>
+
+### Contribution Activity
+
+<p align="center">
+  <a href="https://github.com/tuan3011">
+    <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=tuan3011&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Contribution Activity Graph" />
+  </a>
+</p>
+
+---
 
 ## Connect With Me
 
-- LinkedIn: [Võ Thanh Tuấn](https://www.linkedin.com/in/thanhtuan3011/)
-- Email: [vothanhtuan3011@gmail.com](mailto:vothanhtuan3011@gmail.com)
-- LeetCode: [ttuan3011](https://leetcode.com/u/ttuan3011/)
+<div align="center">
+
+[LinkedIn](https://www.linkedin.com/in/thanhtuan3011/) · [Email](mailto:vothanhtuan3011@gmail.com) · [LeetCode](https://leetcode.com/u/ttuan3011/) · [GitHub](https://github.com/tuan3011)
+
+</div>
