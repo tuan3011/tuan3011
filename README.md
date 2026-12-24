@@ -1,5 +1,3 @@
-<div align="center">
-
 # Võ Thanh Tuấn
 
 ### Software Engineer | Full-Stack Development
@@ -9,8 +7,6 @@
 Ho Chi Minh City, Vietnam
 
 [LinkedIn](https://www.linkedin.com/in/thanhtuan3011/) · [Email](mailto:vothanhtuan3011@gmail.com) · [LeetCode](https://leetcode.com/u/ttuan3011/)
-
-</div>
 
 ---
 
@@ -46,7 +42,7 @@ I also have hands-on experience with AI-assisted software development and multi-
 ## Technical Stack
 
 | Category | Technologies |
-|:---------|:-------------|
+| :--- | :--- |
 | **Languages** | Java, TypeScript, SQL, C++ |
 | **Backend** | Spring Boot, Spring Data JPA, Hibernate, Spring Security |
 | **Frontend** | React, TypeScript |
@@ -119,20 +115,20 @@ A long-term commitment to strengthening problem-solving skills, algorithmic thin
 
 ## GitHub Analytics
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=tuan3011&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tuan3011&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most Used Languages" />
+<p align="left">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=tuan3011&amp;show_icons=true&amp;include_all_commits=true&amp;bg_color=000000&amp;title_color=FFFFFF&amp;text_color=C9D1D9&amp;icon_color=FFFFFF&amp;ring_color=FFFFFF&amp;border_color=30363D&amp;border_radius=8&amp;card_width=470" alt="GitHub Stats" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tuan3011&amp;layout=compact&amp;langs_count=8&amp;bg_color=000000&amp;title_color=FFFFFF&amp;text_color=C9D1D9&amp;border_color=30363D&amp;border_radius=8&amp;card_width=456" alt="Most Used Languages" />
 </p>
 
-<p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=tuan3011&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+<p align="left">
+  <img width="100%" src="https://streak-stats.demolab.com?user=tuan3011&amp;background=000000&amp;border=30363D&amp;stroke=30363D&amp;ring=FFFFFF&amp;fire=FFFFFF&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;currStreakLabel=FFFFFF&amp;sideLabels=C9D1D9&amp;dates=8B949E&amp;border_radius=8&amp;card_width=950" alt="GitHub Streak" />
 </p>
 
 ### Contribution Activity
 
-<p align="center">
+<p align="left">
   <a href="https://github.com/tuan3011">
-    <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=tuan3011&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Contribution Activity Graph" />
+    <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=tuan3011&amp;bg_color=000000&amp;color=C9D1D9&amp;line=FFFFFF&amp;point=8B949E&amp;area_color=30363D&amp;area=true&amp;hide_border=true&amp;hide_title=true&amp;radius=8" alt="GitHub Activity Graph" />
   </a>
 </p>
 
@@ -140,8 +136,7 @@ A long-term commitment to strengthening problem-solving skills, algorithmic thin
 
 ## Connect With Me
 
-<div align="center">
-
-[LinkedIn](https://www.linkedin.com/in/thanhtuan3011/) · [Email](mailto:vothanhtuan3011@gmail.com) · [LeetCode](https://leetcode.com/u/ttuan3011/) · [GitHub](https://github.com/tuan3011)
-
-</div>
+- **LinkedIn:** [Võ Thanh Tuấn](https://www.linkedin.com/in/thanhtuan3011/)
+- **Email:** [vothanhtuan3011@gmail.com](mailto:vothanhtuan3011@gmail.com)
+- **LeetCode:** [ttuan3011](https://leetcode.com/u/ttuan3011/)
+- **GitHub:** [tuan3011](https://github.com/tuan3011)
