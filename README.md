@@ -94,12 +94,6 @@ I build full-stack software for real business needs. At Humventures I work on CR
 </table>
 
 <br />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tuan3011/tuan3011/output/snake-dark.svg" />
-  <img width="703" alt="Snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/tuan3011/tuan3011/output/snake-light.svg" />
-</picture>
-
 </div>
 
 ## Experience
