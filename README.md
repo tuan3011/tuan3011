@@ -1,10 +1,10 @@
 <div align="center">
 
-<img width="100%" alt="Võ Thanh Tuấn, Software Engineer, Full-Stack Development" src="https://capsule-render.vercel.app/api?type=rect&height=180&color=0d1117&text=V%C3%B5%20Thanh%20Tu%E1%BA%A5n&fontColor=ffffff&fontSize=52&fontAlignY=42&desc=Software%20Engineer%20%7C%20Full-Stack%20Development&descSize=18&descAlignY=70" />
+<img width="100%" alt="Võ Thanh Tuấn, Software Engineer, Full-Stack Development" src="https://capsule-render.vercel.app/api?type=rect&height=130&color=0d1117&text=V%C3%B5%20Thanh%20Tu%E1%BA%A5n&fontColor=ffffff&fontSize=52&fontAlignY=44&desc=Software%20Engineer%20%7C%20Full-Stack%20Development&descSize=18&descAlignY=81" />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=2000&pause=800&color=FFFFFF&center=true&vCenter=true&width=440&height=44&lines=Java;Spring+Boot;React;TypeScript;PostgreSQL;Apache+Kafka;Docker;AWS+EC2;Playwright" />
-  <img alt="Java, Spring Boot, React, TypeScript, PostgreSQL, Apache Kafka, Docker, AWS EC2, Playwright" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=2000&pause=800&color=000000&center=true&vCenter=true&width=440&height=44&lines=Java;Spring+Boot;React;TypeScript;PostgreSQL;Apache+Kafka;Docker;AWS+EC2;Playwright" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=2000&pause=800&color=FFFFFF&center=true&vCenter=true&width=440&height=30&lines=Java;Spring+Boot;React;TypeScript;PostgreSQL;Apache+Kafka;Docker;AWS+EC2;Playwright" />
+  <img alt="Java, Spring Boot, React, TypeScript, PostgreSQL, Apache Kafka, Docker, AWS EC2, Playwright" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=2000&pause=800&color=000000&center=true&vCenter=true&width=440&height=30&lines=Java;Spring+Boot;React;TypeScript;PostgreSQL;Apache+Kafka;Docker;AWS+EC2;Playwright" />
 </picture>
 
 **IT Intern (Full Stack) at Humventures** · **Software Engineering Student at FPT University**
@@ -93,7 +93,6 @@ I build full-stack software for real business needs. At Humventures I work on CR
 </tr>
 </table>
 
-<br />
 </div>
 
 ## Experience
