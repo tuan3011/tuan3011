@@ -7,7 +7,7 @@
   <img alt="Java, Spring Boot, React, TypeScript, PostgreSQL, Apache Kafka, Docker, AWS EC2, Playwright" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=2000&pause=800&color=000000&center=true&vCenter=true&width=440&height=30&lines=Java;Spring+Boot;React;TypeScript;PostgreSQL;Apache+Kafka;Docker;AWS+EC2;Playwright" />
 </picture>
 
-**IT Intern (Full Stack) at Humventures** · **Software Engineering Student at FPT University**
+**IT Intern (Full Stack) at HumVentures** · **Software Engineering Student at FPT University**
 
 Ho Chi Minh City, Vietnam
 
@@ -17,7 +17,7 @@ Ho Chi Minh City, Vietnam
 
 ## About Me
 
-I build full-stack software for real business needs. At Humventures I work on CRM and ticket management systems, across backend, frontend and database.
+I build full-stack software for real business needs. At HumVentures I work on CRM and ticket management systems, across backend, frontend and database.
 
 - **Focus:** backend architecture, microservices, database design, cloud infrastructure and automated testing
 - **How I work:** AI-assisted development and multi-agent orchestration are part of my daily workflow, from implementation to code review
