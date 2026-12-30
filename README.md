@@ -28,30 +28,30 @@ I build full-stack software for real business needs. At Humventures I work on CR
 <div align="center">
 
 <table>
-<tr>
-<td align="center" width="90"><img height="36" alt="" src="https://img.shields.io/badge/-0d1117?style=for-the-badge&logo=openjdk&logoColor=white" /><br />Java</td>
-<td align="center" width="90"><img height="36" alt="" src="https://img.shields.io/badge/-0d1117?style=for-the-badge&logo=typescript&logoColor=white" /><br />TypeScript</td>
-<td align="center" width="90"><img height="36" alt="" src="https://img.shields.io/badge/-0d1117?style=for-the-badge&logo=cplusplus&logoColor=white" /><br />C++</td>
-<td align="center" width="90"><img height="36" alt="" src="https://img.shields.io/badge/-0d1117?style=for-the-badge&logo=springboot&logoColor=white" /><br />Spring Boot</td>
-<td align="center" width="90"><img height="36" alt="" src="https://img.shields.io/badge/-0d1117?style=for-the-badge&logo=hibernate&logoColor=white" /><br />Hibernate</td>
-<td align="center" width="90"><img height="36" alt="" src="https://img.shields.io/badge/-0d1117?style=for-the-badge&logo=react&logoColor=white" /><br />React</td>
-</tr>
-<tr>
-<td align="center" width="90"><img height="36" alt="" src="https://img.shields.io/badge/-0d1117?style=for-the-badge&logo=postgresql&logoColor=white" /><br />PostgreSQL</td>
-<td align="center" width="90"><img height="36" alt="" src="https://img.shields.io/badge/-0d1117?style=for-the-badge&logo=mysql&logoColor=white" /><br />MySQL</td>
-<td align="center" width="90"><img height="36" alt="" src="https://img.shields.io/badge/-0d1117?style=for-the-badge&logo=apachekafka&logoColor=white" /><br />Kafka</td>
-<td align="center" width="90"><img height="36" alt="" src="https://img.shields.io/badge/-0d1117?style=for-the-badge&logo=docker&logoColor=white" /><br />Docker</td>
-<td align="center" width="90"><img height="36" alt="" src="https://img.shields.io/badge/-0d1117?style=for-the-badge&logo=gitlab&logoColor=white" /><br />GitLab</td>
-<td align="center" width="90"><img height="36" alt="" src="https://img.shields.io/badge/-0d1117?style=for-the-badge&logo=nginx&logoColor=white" /><br />Nginx</td>
-</tr>
-<tr>
-<td align="center" width="90"><img height="36" alt="" src="https://img.shields.io/badge/-0d1117?style=for-the-badge&logo=linux&logoColor=white" /><br />Linux</td>
-<td align="center" width="90"><img height="36" alt="" src="https://img.shields.io/badge/-0d1117?style=for-the-badge&logo=ubuntu&logoColor=white" /><br />Ubuntu</td>
-<td align="center" width="90"><img height="36" alt="" src="https://img.shields.io/badge/-0d1117?style=for-the-badge&logo=flyway&logoColor=white" /><br />Flyway</td>
-<td align="center" width="90"><img height="36" alt="" src="https://img.shields.io/badge/-0d1117?style=for-the-badge&logo=postman&logoColor=white" /><br />Postman</td>
-<td align="center" width="90"><img height="36" alt="" src="https://img.shields.io/badge/-0d1117?style=for-the-badge&logo=swagger&logoColor=white" /><br />Swagger</td>
-<td align="center" width="90"><img height="36" alt="" src="https://img.shields.io/badge/-0d1117?style=for-the-badge&logo=git&logoColor=white" /><br />Git</td>
-</tr>
+<tbody><tr>
+<td align="center" width="140"><picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/fa6-brands/java.svg?color=white&width=52&height=52" /><img width="52" height="52" alt="" src="https://api.iconify.design/fa6-brands/java.svg?color=black&width=52&height=52" /></picture><br />Java</td>
+<td align="center" width="140"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/typescript/white" /><img width="52" height="52" alt="" src="https://cdn.simpleicons.org/typescript/black" /></picture><br />TypeScript</td>
+<td align="center" width="140"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/cplusplus/white" /><img width="52" height="52" alt="" src="https://cdn.simpleicons.org/cplusplus/black" /></picture><br />C++</td>
+<td align="center" width="140"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/springboot/white" /><img width="52" height="52" alt="" src="https://cdn.simpleicons.org/springboot/black" /></picture><br />Spring Boot</td>
+<td align="center" width="140"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/hibernate/white" /><img width="52" height="52" alt="" src="https://cdn.simpleicons.org/hibernate/black" /></picture><br />Hibernate</td>
+<td align="center" width="140"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/react/white" /><img width="52" height="52" alt="" src="https://cdn.simpleicons.org/react/black" /></picture><br />React</td>
+</tr></tbody>
+<tbody><tr>
+<td align="center" width="140"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/postgresql/white" /><img width="52" height="52" alt="" src="https://cdn.simpleicons.org/postgresql/black" /></picture><br />PostgreSQL</td>
+<td align="center" width="140"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/mysql/white" /><img width="52" height="52" alt="" src="https://cdn.simpleicons.org/mysql/black" /></picture><br />MySQL</td>
+<td align="center" width="140"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/apachekafka/white" /><img width="52" height="52" alt="" src="https://cdn.simpleicons.org/apachekafka/black" /></picture><br />Kafka</td>
+<td align="center" width="140"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/docker/white" /><img width="52" height="52" alt="" src="https://cdn.simpleicons.org/docker/black" /></picture><br />Docker</td>
+<td align="center" width="140"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/gitlab/white" /><img width="52" height="52" alt="" src="https://cdn.simpleicons.org/gitlab/black" /></picture><br />GitLab</td>
+<td align="center" width="140"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/nginx/white" /><img width="52" height="52" alt="" src="https://cdn.simpleicons.org/nginx/black" /></picture><br />Nginx</td>
+</tr></tbody>
+<tbody><tr>
+<td align="center" width="140"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/linux/white" /><img width="52" height="52" alt="" src="https://cdn.simpleicons.org/linux/black" /></picture><br />Linux</td>
+<td align="center" width="140"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/ubuntu/white" /><img width="52" height="52" alt="" src="https://cdn.simpleicons.org/ubuntu/black" /></picture><br />Ubuntu</td>
+<td align="center" width="140"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/flyway/white" /><img width="52" height="52" alt="" src="https://cdn.simpleicons.org/flyway/black" /></picture><br />Flyway</td>
+<td align="center" width="140"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/postman/white" /><img width="52" height="52" alt="" src="https://cdn.simpleicons.org/postman/black" /></picture><br />Postman</td>
+<td align="center" width="140"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/swagger/white" /><img width="52" height="52" alt="" src="https://cdn.simpleicons.org/swagger/black" /></picture><br />Swagger</td>
+<td align="center" width="140"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/git/white" /><img width="52" height="52" alt="" src="https://cdn.simpleicons.org/git/black" /></picture><br />Git</td>
+</tr></tbody>
 </table>
 
 </div>
@@ -83,14 +83,14 @@ I build full-stack software for real business needs. At Humventures I work on CR
 <div align="center">
 
 <table>
-<tr>
-<td align="center"><img width="324" alt="GitHub stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=tuan3011&theme=github_dark&title_color=ffffff&text_color=c9d1d9&bg_color=0d1117&border_color=0d1117&icon_color=ffffff&chart_color=ffffff" /></td>
-<td align="center"><img width="324" alt="GitHub commits by hour of day" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=tuan3011&theme=github_dark&utcOffset=7&title_color=ffffff&text_color=c9d1d9&bg_color=0d1117&border_color=0d1117&icon_color=ffffff&chart_color=ffffff" /></td>
-</tr>
-<tr>
-<td align="center"><img width="324" alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=tuan3011&card_width=340&card_height=200&border_radius=5&background=0d1117&border=0d1117&stroke=30363d&ring=ffffff&fire=ffffff&currStreakNum=ffffff&currStreakLabel=ffffff&sideNums=ffffff&sideLabels=c9d1d9&dates=8b949e" /></td>
-<td align="center"><img width="324" alt="LeetCode stats" src="https://leetcard.jacoblin.cool/ttuan3011?width=544&height=200&border=0&radius=0&ext=heatmap&hide=icon&colors=0d1117,30363d,ffffff,c9d1d9,ffffff,ffffff,b0b0b0,707070" /></td>
-</tr>
+<tbody><tr>
+<td align="center"><img width="394" alt="GitHub stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=tuan3011&theme=github_dark&title_color=ffffff&text_color=c9d1d9&bg_color=0d1117&border_color=0d1117&icon_color=ffffff&chart_color=ffffff" /></td>
+<td align="center"><img width="394" alt="GitHub commits by hour of day" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=tuan3011&theme=github_dark&utcOffset=7&title_color=ffffff&text_color=c9d1d9&bg_color=0d1117&border_color=0d1117&icon_color=ffffff&chart_color=ffffff" /></td>
+</tr></tbody>
+<tbody><tr>
+<td align="center"><img width="394" alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=tuan3011&card_width=340&card_height=200&border_radius=5&background=0d1117&border=0d1117&stroke=30363d&ring=ffffff&fire=ffffff&currStreakNum=ffffff&currStreakLabel=ffffff&sideNums=ffffff&sideLabels=c9d1d9&dates=8b949e" /></td>
+<td align="center"><img width="394" alt="LeetCode stats" src="https://leetcard.jacoblin.cool/ttuan3011?width=544&height=200&border=0&radius=0&ext=heatmap&hide=icon&colors=0d1117,30363d,ffffff,c9d1d9,ffffff,ffffff,b0b0b0,707070" /></td>
+</tr></tbody>
 </table>
 
 </div>
